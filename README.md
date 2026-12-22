@@ -62,6 +62,11 @@ If you like the template, please star this repository to inspire the team to cre
 
 ### Update Log
 
+**22 December 2026**
+
+- Upgraded `next` and `eslint-config-next` to `16.5.3`.
+- Updated dependencies (`postcss`, `autoprefixer`, `prettier`, `@types/node`, `@types/react`).
+
 **17 November 2026**
 
 - Upgrade dependencies.
